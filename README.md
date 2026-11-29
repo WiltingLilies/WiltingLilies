@@ -1,4 +1,4 @@
-<p align="center">”  Beware of the man that stalk their prey, because you might be next. “</p>
+<p align="center">”  Permanent scars will be left on your skin, forever as a reminder. “</p>
 
 
 <p align="center">·</p>
@@ -20,6 +20,9 @@
   </a>
 </p>
 <p align="center">↻ ◁ || ▷ ↺ ⩇⩇:⩇⩇</p>
+
+[prns.cc](https://pronouns.cc/@fyosayu)   ᛝ   [prns.cc 2](https://pronouns.cc/@nekokitty)  ᛝ  [carrd](https://kittysayu.carrd.co/)  ᛝ  [dc]( discord.com/users/1218015579684733062)
+
 
 <p align="center">·</p>
 
