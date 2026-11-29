@@ -1,11 +1,8 @@
 <p align="center">”  Permanent scars will be left on your skin, forever as a reminder. “</p>
 
 
-<p align="center">·</p>
-
-<p align="center">·</p>
-
 ***
+
 
 <p align="center">·</p>
 
