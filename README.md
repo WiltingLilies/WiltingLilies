@@ -39,7 +39,7 @@
 
  <div align="center">
 <details>
-<summary>  &nbsp;&nbsp;Sharing statuses + meaning</summary><br>
+<summary>  &nbsp;&nbsp;My sharing statuses + meaning</summary><br>
 <p align="center">Hypernonsharing ⬩➤ fiercely protective version of nonsharing. it goes beyond simply politely ignoring or quietly blocking. you view the presence of a double as an active threat to your comfort.</p>
 <p align="center">Strict nonsharing ⬩➤ strictly " doubles dni " avoid doubles and possible or whenever block them on sight just for absolute peace.</p>
 <p align="center">Voidsharing ⬩➤ acts as a non - negotiable form of nonsharing and total isolation from doubles. sharing is completely out of the question. while others may end up changing their don 't sharing status over time, you see that as an like there 's a void would be. hence, option. where sharing the name.</p>
