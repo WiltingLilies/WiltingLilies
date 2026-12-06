@@ -23,6 +23,7 @@
   <a href="https://pronouns.cc/@nekokitty">Prns.cc 2 ! important !</a> ᛝ
   <a href="https://kittysayu.carrd.co/">Carrd</a> ᛝ
   <a href="discord.com/users/1218015579684733062">Dc</a> ᛝ
+  <a href="https://guns.lol/sayukitty">guns.lol</a> ᛝ
   <a href="https://colormytree.me/2026/01M8ZY5V73DDFNF1SSM44RY7KJ">My tree</a>
 </p>
 
