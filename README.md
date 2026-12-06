@@ -1,3 +1,9 @@
+![Fyosayu](https://files.catbox.moe/x85bo6.png)
+
+<p align="center">·</p>
+
+<p align="center">·</p>
+
 <p align="center">”  Permanent scars will be left on your skin, forever as a reminder. “</p>
 
 
