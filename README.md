@@ -66,4 +66,4 @@
 
 <p align="center">·</p>
 
-![Sayaka](https://pin.it/3D0n55KF9)
+![Sayaka](https://files.catbox.moe/by4ayb.gif)
