@@ -61,3 +61,9 @@
 <p align="center">Fragilesharing ⬩➤ prefer not to see doubles because encountering them may cause comparison or feelings of inferiority.</p>
 <p align="center">Sicksharing ⬩➤ feel physically or mentally ill when you see doubles.</p>
 <p align="center">Ficto-illsharing ⬩➤ feel physically anxious, nauseous, sick, ill or distressed at the thought or sight of fictional ships with your f/o.</p>
+
+<p align="center">·</p>
+
+<p align="center">·</p>
+
+![Sayaka](https://pin.it/3D0n55KF9)
