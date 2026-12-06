@@ -1,4 +1,7 @@
-![Fyosayu](https://files.catbox.moe/x85bo6.png)
+<p align="center">
+  <img width="460" height="300" src="https://files.catbox.moe/x85bo6.png">
+</p>
+
 
 <p align="center">·</p>
 
