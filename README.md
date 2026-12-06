@@ -2,7 +2,7 @@
   <img width="500" height="300" src="https://files.catbox.moe/x85bo6.png">
 </p>
 
-<p align="center">— Creds to @starpower for fyosayu crumbs</p>
+<p align="center">— Creds to @st4rpower for fyosayu crumbs</p>
 
 <p align="center">·</p>
 
