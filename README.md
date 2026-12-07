@@ -62,5 +62,6 @@
 <p align="center">Sicksharing ⬩➤ feel physically or mentally ill when you see doubles.</p>
 <p align="center">Ficto-illsharing ⬩➤ feel physically anxious, nauseous, sick, ill or distressed at the thought or sight of fictional ships with your f/o.</p>
 
-<img src="https://files.catbox.moe/wvdwnx.jpg" width="150" /> <img src="https://files.catbox.moe/y255ij.jpg" width="150" />
+<img src="https://files.catbox.moe/wvdwnx.jpg" width="150" /> 
+<img src="https://files.catbox.moe/y255ij.jpg" width="150" />
 proof ray bullies me 😢😢😢😢😢
