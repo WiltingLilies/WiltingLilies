@@ -6,7 +6,7 @@
 
 <p align="center">·̩͙།† ͝ ︶ ͝ ⏝ ͝ ︶ ͝ †། ·̩͙</p>
 
-<p align="center">·</p>
+<p align="center">—</p>
 
 <p align="center">”  What doesn't kill you leaves you addicted for life. “</p>
 
@@ -16,7 +16,7 @@
 
 <p align="center">﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌</p>
 
-<p align="center">—</p>
+<p align="center">·</p>
 
 
 
@@ -32,7 +32,7 @@
 
 
 
-<p align="center">—</p>
+<p align="center">·</p>
 
 <p align="center">﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌</p>
 
