@@ -28,8 +28,11 @@
   <a href="https://sayufyo.straw.page">strawpage</a>
   </p>
 
+<p align="center">Read ⤴</p>
 
-<p align="center">Sign</p>
+<p align="center">,</p>
+
+<p align="center">Sign ⤵︎</p>
 
 <p align="center">
   <a href="https://impish.app/capsule/c/qhzfzbkq">capsule!</a> ᛝ
