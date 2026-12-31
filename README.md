@@ -24,7 +24,7 @@
   <a href="https://pronouns.cc/@fyosayu">Prns.cc 1</a> ᛝ
   <a href="https://kittysayu.carrd.co/">Carrd</a> ᛝ
   <a href="discord.com/users/1218015579684733062">Dc</a> ᛝ
-  <a href="https://guns.lol/sayukitty">guns.lol</a> ᛝ
+  <a href="https://guns.lol/sayukitty">My typology</a> ᛝ
   <a href="https://sayufyo.straw.page">strawpage</a>
   </p>
 
