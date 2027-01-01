@@ -35,9 +35,7 @@
 <p align="center">Sign ⤵︎</p>
 
 <p align="center">
-  <a href="https://impish.app/capsule/c/qhzfzbkq">capsule!</a> ᛝ
-  <a href="https://sayukitty.atabook.org/">atabook</a> ᛝ
-  <a href="https://colormytree.me/2026/01M8ZY5V73DDFNF1SSM44RY7KJ">My tree</a>
+  <a href="https://sayukitty.atabook.org/">atabook</a>
 </p>
 
 
